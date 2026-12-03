@@ -50,4 +50,84 @@ The tool also showed its limits. On the first run, 89 columns were flagged by mi
 **Mainly Stage C (Design).** At this stage the column grid is set, but it can still be changed cheaply. A flagged column can be moved, or a beam or wall can be added below it.
 
 It could also be used:
-- **Late in Stage B**, as a quick check when the first structural grid is placed on top of the
+- **Late in Stage B**, as a quick check when the first structural grid is placed on top of the architectural model.
+- **In Stage D**, as a coordination check before the model is handed over, to make sure nothing was moved by mistake.
+
+It is less useful in Stage A, because there is usually no structural model yet.
+
+---
+
+## 2. Individual reflections
+
+<!-- Each group member fills in their own section. Delete the guidance comments before handing in. -->
+
+### 2.1 <!-- Name 1 -->
+
+#### My learning experience
+
+**Where I started:** <!-- e.g. "I had used Revit and opened IFC files, but I had never used GitHub or looked inside an IFC file with Python." -->
+
+**Where I ended:** <!-- e.g. "I can now use GitHub for group work, read an IFC model with IfcOpenShell, write an IDS and build a small checking tool." -->
+
+**What I still need to learn:** <!-- e.g. "Branches and pull requests in practice, working with geometry more robustly, and BCF for sending issues back to the modeller." -->
+
+**How I might use OpenBIM in the future:** <!-- e.g. "To check structural models automatically before design reviews, and to share scripts with colleagues on GitHub." -->
+
+#### The process of developing the tutorial
+
+<!-- About making the A3 GitHub tutorial: how you split the work, what was hard (e.g. keeping the video to about 3 minutes), what you learnt from teaching it. -->
+
+- **Did the course help me define questions for my thesis?** <!-- Yes/no and why. -->
+- **Would I have preferred less choice in the use cases?** <!-- e.g. "No. Choosing our own claim made it more relevant, but it took time to get started." -->
+- **Was the number of tools OK?** <!-- More/less? Which would you leave out? -->
+
+#### My future with OpenBIM
+
+- **In my thesis:** <!-- likely / not likely, and why -->
+- **In my professional life (next 10 years):** <!-- likely / not likely, and why -->
+
+#### Wrap-up
+
+In A1 and A2 we looked at the building and found a claim we could check: that columns carry their load straight down. In A2 we did this by hand for the glulam columns only. In A3 we made a tutorial on GitHub for OpenBIM, which taught us how to share and document technical work. In A4 we used that to build and document a tool that checks all columns, and we found both real design questions and model errors. In A5 we see that the main value is not the code itself, but making the check repeatable and shareable, and that the model must be good before any tool can be trusted.
+
+---
+
+### 2.2 <!-- Name 2 -->
+
+#### My learning experience
+**Where I started:**
+**Where I ended:**
+**What I still need to learn:**
+**How I might use OpenBIM in the future:**
+
+#### The process of developing the tutorial
+- **Did the course help me define questions for my thesis?**
+- **Would I have preferred less choice in the use cases?**
+- **Was the number of tools OK?**
+
+#### My future with OpenBIM
+- **In my thesis:**
+- **In my professional life (next 10 years):**
+
+#### Wrap-up
+
+---
+
+### 2.3 <!-- Name 3 -->
+
+#### My learning experience
+**Where I started:**
+**Where I ended:**
+**What I still need to learn:**
+**How I might use OpenBIM in the future:**
+
+#### The process of developing the tutorial
+- **Did the course help me define questions for my thesis?**
+- **Would I have preferred less choice in the use cases?**
+- **Was the number of tools OK?**
+
+#### My future with OpenBIM
+- **In my thesis:**
+- **In my professional life (next 10 years):**
+
+#### Wrap-up
