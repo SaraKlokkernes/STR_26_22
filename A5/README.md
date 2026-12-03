@@ -86,10 +86,6 @@ It is less useful in Stage A, because there is usually no structural model yet.
 - **In my thesis:** <!-- likely / not likely, and why -->
 - **In my professional life (next 10 years):** <!-- likely / not likely, and why -->
 
-#### Wrap-up
-
-In A1 and A2 we looked at the building and found a claim we could check: that columns carry their load straight down. In A2 we did this by hand for the glulam columns only. In A3 we made a tutorial on GitHub for OpenBIM, which taught us how to share and document technical work. In A4 we used that to build and document a tool that checks all columns, and we found both real design questions and model errors. In A5 we see that the main value is not the code itself, but making the check repeatable and shareable, and that the model must be good before any tool can be trusted.
-
 ---
 
 ### 2.2 <!-- Name 2 -->
@@ -108,8 +104,6 @@ In A1 and A2 we looked at the building and found a claim we could check: that co
 #### My future with OpenBIM
 - **In my thesis:**
 - **In my professional life (next 10 years):**
-
-#### Wrap-up
 
 ---
 
@@ -130,4 +124,8 @@ In A1 and A2 we looked at the building and found a claim we could check: that co
 - **In my thesis:**
 - **In my professional life (next 10 years):**
 
-#### Wrap-up
+---
+
+## Use of AI
+
+We used an AI assistant (Claude, by Anthropic) to help write the code, tests, IDS and README, to read the results, to set up GitHub, and to draft this A5 reflection. The group chose the claim, ran the tool on the model and checked the results.
