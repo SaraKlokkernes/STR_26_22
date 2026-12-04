@@ -87,7 +87,7 @@ It is less useful in Stage A, because there is usually no structural model yet.
 
 ---
 
-### 2.2 <!-- Sara -->
+### 2.2 Sara
 
 #### My learning experience
 **Where I started:** I had used BIM models in Revit before, but I had never looked inside an IFC file with Python, and I had never used GitHub. I rated my Python confidence as 2 out of 4, mostly because i know we could use AI.
