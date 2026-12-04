@@ -60,30 +60,57 @@ It is less useful in Stage A, because there is usually no structural model yet.
 
 <!-- Each group member fills in their own section. Delete the guidance comments before handing in. -->
 
-### 2.1 <!-- Name 1 -->
+### 2.1 Aurelia
 
 #### My learning experience
 
-**Where I started:** <!-- e.g. "I had used Revit and opened IFC files, but I had never used GitHub or looked inside an IFC file with Python." -->
+**Where I started:**
 
-**Where I ended:** <!-- e.g. "I can now use GitHub for group work, read an IFC model with IfcOpenShell, write an IDS and build a small checking tool." -->
+Before starting this course, I had very limited experience with BIM and digital tools. I had worked a little with Revit and Python before, but my knowledge was rather basic. I had almost no experience with OpenBIM, IFC files or GitHub.
 
-**What I still need to learn:** <!-- e.g. "Branches and pull requests in practice, working with geometry more robustly, and BCF for sending issues back to the modeller." -->
+**Where I ended:**
 
-**How I might use OpenBIM in the future:** <!-- e.g. "To check structural models automatically before design reviews, and to share scripts with colleagues on GitHub." -->
+Throughout the course, I became familiar with several new tools and gained a better understanding of how OpenBIM can be used in structural engineering. I learned how information can be extracted from IFC models and used for automated model checks. I also gained experience with GitHub as a platform for collaboration and documentation.
+
+**What I still need to learn:**
+
+Although I have improved my skills, I still find it challenging to use some of the tools correctly and to write Python code independently. Developing our own tool in A4 was particularly challenging for me. I would therefore like to improve my programming skills and become more confident in working with IFC data and automated processes.
+
+**How I might use OpenBIM in the future:**
+
+I can imagine using OpenBIM for structural model checking, improving data quality and automating repetitive engineering tasks.
 
 #### The process of developing the tutorial
 
-<!-- About making the A3 GitHub tutorial: how you split the work, what was hard (e.g. keeping the video to about 3 minutes), what you learnt from teaching it. -->
+- **Did the course help me define questions for my thesis?**
 
-- **Did the course help me define questions for my thesis?** <!-- Yes/no and why. -->
-- **Would I have preferred less choice in the use cases?** <!-- e.g. "No. Choosing our own claim made it more relevant, but it took time to get started." -->
-- **Was the number of tools OK?** <!-- More/less? Which would you leave out? -->
+  My master's thesis will focus on fibre-reinforced concrete. Although my research topic is not directly related to our use case, the course has given me a better understanding of digital workflows and how engineering information can be managed and processed. This knowledge could potentially be useful when working with research data or integrating material information into digital models.
+
+- **Would I have preferred less choice in the use cases?**
+
+  I appreciated the freedom to choose our own use case. However, especially at the beginning of the course, I sometimes found it difficult to understand what was expected from us. Clearer assignment descriptions and practical examples would have helped me get started. On the other hand, I appreciated the opportunity to ask questions during and after the lectures, which helped clarify uncertainties.
+
+- **Was the number of tools OK?**
+
+  The number of tools was manageable, although learning several unfamiliar tools within a relatively short period was challenging. More time to practise with the individual tools would have helped me become more confident in using them independently.
 
 #### My future with OpenBIM
 
-- **In my thesis:** <!-- likely / not likely, and why -->
-- **In my professional life (next 10 years):** <!-- likely / not likely, and why -->
+- **In my thesis:**
+
+  Since my master's thesis will focus on fibre-reinforced concrete, OpenBIM will probably not be its main focus. Nevertheless, there could be opportunities to apply some of the knowledge gained in this course, for example when managing material properties or working with digital structural models.
+
+- **In my professional life (next 10 years):**
+
+  I believe that OpenBIM and automated workflows will become increasingly important in the construction industry over the next ten years. As a future structural engineer, I expect to encounter these technologies in my professional life. They have the potential to improve collaboration between different disciplines, reduce manual work and support more efficient design and verification processes. Therefore, I consider the basic knowledge gained in this course valuable for my future career.
+
+#### Wrap-up: My journey from A1 to A5
+
+Looking back at the assignments, I can see a clear development in my understanding of OpenBIM. Our group shared the workload relatively evenly overall, although I contributed less to the first assignment and became more involved in the later assignments.
+
+Developing our Column Support Check in A4 was one of the most challenging parts of the course, but it also helped me understand the potential and limitations of automated model checking. In particular, I learned that the reliability of automated checks strongly depends on the quality and classification of the information within the IFC model.
+
+Although I still have a lot to learn, I now have a better understanding of how digital tools can support structural engineering and why engineering judgement remains important when interpreting automated results. Overall, the course has given me a useful foundation for further developing my digital skills.
 
 ---
 
