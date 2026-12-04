@@ -140,22 +140,53 @@ In A1 we found that the B308X model had only 2 IfcBeam elements, although the re
 
 ---
 
-### 2.3 <!-- Name 3 -->
+### 2.3 [Selma]
 
 #### My learning experience
+
 **Where I started:**
+
+Before this course, I had used BIM modelling tools such as Revit a lot and was very familiar with them. I also had some experience with Python, but my knowledge was quite basic. I had some experience with OpenBIM, IFC files and GitHub as well.
+
 **Where I ended:**
+
+During the course, I became more familiar with the tools I already knew a little. I learned how to extract information from IFC models and how to use it for different purposes, such as checking specific elements in a model. I also gained more experience with GitHub.
+
 **What I still need to learn:**
+
+I still find it challenging to code in Python and to understand what the different parts of the code do. Developing our tool in A4 was also challenging, as it was difficult at first to understand what we needed to do to make the tool work. I would like to develop my programming skills further and become better at extracting information from IFC files.
+
 **How I might use OpenBIM in the future:**
 
+I can imagine using OpenBIM to check specific components in BIM models, for example whether columns, beams and slabs have the right properties, dimensions and classifications before the model is used for structural design. In my summer job in structural engineering, I saw that structural engineers often work with models made by other disciplines, so being able to check them quickly and automatically would save time and reduce errors. I could also use OpenBIM to extract information from IFC models, such as quantities and material data, and use it in calculations or to compare design options.
+
 #### The process of developing the tutorial
+
 - **Did the course help me define questions for my thesis?**
+
+  My master's thesis will be about the optimisation of data centre structures, and I believe the course can help me with it. Optimising a structure often means comparing several design options, for example different column grids, spans or slab thicknesses. With OpenBIM, information such as quantities, dimensions and materials can be extracted from IFC models and compared automatically, instead of reading each model by hand. The course also made me think about which questions a model can and cannot answer, for example whether the model contains the information I need and whether it is classified correctly. Data centres have heavy equipment loads, so checks similar to our Column Support Check, where loads must have a clear path down through the structure, could also be relevant.
+
 - **Would I have preferred less choice in the use cases?**
+
+  I liked that the use cases were very open and that we could decide what we wanted to do ourselves. I did sometimes find it challenging to understand what was expected of us. Examples would have helped me understand the tasks better.
+
 - **Was the number of tools OK?**
 
+  I think the number of tools was good. Even though figuring out the assignments was sometimes challenging, it was still manageable.
+
 #### My future with OpenBIM
+
 - **In my thesis:**
+
+  There are definitely opportunities for me to use OpenBIM in my thesis. I have not yet decided exactly how I want to optimise the data centre structures, so OpenBIM could become part of the method, for example to extract quantities from IFC models and compare different design options.
+
 - **In my professional life (next 10 years):**
+
+  I believe OpenBIM could help me a lot at work. During my summer job as a consulting structural engineer, we received many IFC files from other engineering disciplines and architects. OpenBIM tools could make it easier to navigate these models, find the relevant components and check the information they contain.
+
+#### Wrap-up: My journey from A1 to A5
+
+Looking back from A1 to A5, I can see a clear development in my understanding of OpenBIM. I now understand the thought process behind a tool better: first defining a claim, then deciding what information the model needs, and finally checking the model automatically. The tasks in our group was also evenly distributed, making the workload manageable. 
 
 ---
 
